@@ -1,9 +1,9 @@
 <!-- ============ HEADER ============ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Saichandana%20N.&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Builder%20%C2%B7%20Hackathon%20Finalist%20%C2%B7%20CSE%20%2728&descSize=18&descAlignY=58" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Saichandana%20N.&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Builder%20%C2%B7%20CSE%20Student%20%C2%B7%20Class%20of%202028&descSize=18&descAlignY=58" width="100%" alt="header" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=640&lines=I+build+things%2C+break+them%2C+and+learn+why;React+%C2%B7+TypeScript+%C2%B7+Firebase+%C2%B7+Spring+Boot;Road-safety+PWA+%E2%86%92+IIT+Madras;Gemini+Student+Ambassador+%E2%9C%A8" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=640&lines=I+build+things%2C+break+them%2C+and+learn+why;Java%2C+MERN+%26+AI+agents+%E2%80%94+always+learning;Built+a+road-emergency+PWA+%F0%9F%9A%91;Gemini+Student+Ambassador+%E2%9C%A8" alt="Typing SVG" /></a>
 
 <br/>
 
@@ -20,8 +20,8 @@
 CS Engineering student at **Sathyabama Institute of Science and Technology, Chennai** (class of 2028).
 I care more about *understanding how things work* than collecting a long list of technologies — and I ship things people can actually open and use.
 
-- 🚑 Built **RoadSOS**, a road-emergency PWA — **For IIT Madras National Road Safety Hackathon 2026**
-- 🥉 **2nd Runner-Up**,  Hackathon 2026
+- 🚑 Built **RoadSOS**, a road-emergency response PWA, for the **IIT Madras National Road Safety Hackathon 2026**
+- 🥉 **2nd Runner-Up**, RCE Hackathon 2026
 - 🏆 Won **Techy Freezy** at Voyage'25 · **Luminary Award 2025–26** (department)
 - 🌱 Currently leveling up on **Java, DSA and backend systems**, aiming for an SDE role
 
@@ -34,11 +34,10 @@ I care more about *understanding how things work* than collecting a long list of
 <td width="50%" valign="top">
 
 ### 🚑 [RoadSOS](https://roadhack.netlify.app)
-**Road-emergency response PWA** · *IIT Madras Finalist*
+**Road-emergency response PWA**
 
 Finds nearby hospitals using OpenStreetMap/Overpass with multi-radius search, routes to the right hospital type by injury, falls back to offline SMS/WhatsApp, and shows **Gemini-powered triage cards**.
 
-`React` `TypeScript` `Firebase` `Gemini` `Overpass API`
 
 [🔗 Live demo](https://roadhack.netlify.app)
 
@@ -50,7 +49,6 @@ Finds nearby hospitals using OpenStreetMap/Overpass with multi-radius search, ro
 
 Full PostgreSQL schema across five modules. Gemini acts *only* as a feature extractor feeding a **transparent scoring engine** — AI that stays explainable.
 
-`Supabase` `PostgreSQL` `Spring Boot` `Gemini`
 
 </td>
 </tr>
@@ -62,27 +60,19 @@ Full PostgreSQL schema across five modules. Gemini acts *only* as a feature extr
 
 **90.7% accuracy · 0.776 macro-F1** on the Davidson dataset. Deployed on HuggingFace and Streamlit.
 
-`Python` `DistilBERT` `HuggingFace` `Streamlit`
+
 
 </td>
 <td width="50%" valign="top">
 
-### 🔎 GenAI RAG System
-**Hybrid-retrieval question answering**
+### 🤖 [Intent Clarification Agent](https://github.com/nsaichandana/intent-clarification-agent)
+**AI agent that turns vague requirements into clear specs**
 
-Dense + BM25 + Reciprocal Rank Fusion, semantic caching and conversation memory.
+Spots ambiguity in a user's request, asks targeted clarification questions instead of guessing, and generates a structured specification with acceptance criteria. Runs on local LLMs with validation rules and **372 passing automated tests**.
 
-`Python` `Gemini API` `ChromaDB`
+`Python` `LangGraph` `Ollama` `Streamlit` `Pydantic` `Pytest`
 
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### 💻 ShopWise
-**Explainable laptop recommendation engine** — rule-based, in Java/Spring Boot. ERD, entity modeling and API endpoints; built while learning backend fundamentals hands-on.
-
-`Java` `Spring Boot` `SQL`
+[🔗 Repository](https://github.com/nsaichandana/intent-clarification-agent)
 
 </td>
 </tr>
@@ -92,12 +82,38 @@ Dense + BM25 + Reciprocal Rank Fusion, semantic caching and conversation memory.
 
 ## 🛠️ Tech stack
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=react,ts,js,html,css,bootstrap,firebase,supabase,netlify&perline=9" /><br/>
-<img src="https://skillicons.dev/icons?i=java,spring,python,fastapi,postgres,mysql,git,github,vscode&perline=9" />
-
-</div>
+<table>
+<tr>
+<td width="170"><b>💬 Languages</b></td>
+<td><img src="https://skillicons.dev/icons?i=js,python,java" /></td>
+</tr>
+<tr>
+<td><b>🎨 Frontend</b></td>
+<td><img src="https://skillicons.dev/icons?i=html,css,bootstrap,react" /></td>
+</tr>
+<tr>
+<td><b>⚙️ MERN Stack</b></td>
+<td><img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs" /></td>
+</tr>
+<tr>
+<td><b>🗄️ Databases</b></td>
+<td><img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres" /></td>
+</tr>
+<tr>
+<td><b>🤖 AI &amp; Agents</b></td>
+<td>
+<img src="https://img.shields.io/badge/AI_Agents-7c3aed?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+<img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white" />
+</td>
+</tr>
+<tr>
+<td><b>🧰 Tools</b></td>
+<td><img src="https://skillicons.dev/icons?i=git,github,pytest" /></td>
+</tr>
+</table>
 
 ---
 
@@ -117,7 +133,7 @@ Dense + BM25 + Reciprocal Rank Fusion, semantic caching and conversation memory.
 
 - 💼 **Web Developer Intern** — Apixy Solutions (3D/WebGL frontend for a real client)
 - 🔐 **Cybersecurity Virtual Intern** — Cisco
-- 💻 **Technical Team** — CODE HUB Sathyabama
+- 💻 **Technical Team** — CODE HUB Sathyabama: worked on the **Projects page** of the club website ([repo](https://github.com/NavaneethJ03/CodeHubWebsite_dev))
 - 👩‍💻 **Management Team** — ACM-W SIST
 - 🚀 **Student Coordinator** — Sathyabama Startup Cell (built the **SHELIX 2026** national women's innovation hackathon site)
 
@@ -152,9 +168,9 @@ Dense + BM25 + Reciprocal Rank Fusion, semantic caching and conversation memory.
 
 ## 🌱 Currently
 
-- 🔭 Building a backend-heavy side project and going deeper into **Java OOP, Spring Boot and SQL**
-- 🧮 Daily **DSA in Java** — arrays → linked lists → trees
-- 🧪 Exploring **RAG and explainable AI** with Gemini
+- 📚 Learning **Java OOP fundamentals** and building backend mini projects with SQL
+- 🤖 Building with **AI agents** and local LLMs
+- 🧮 Solving **DSA topic-wise** on LeetCode (arrays → linked lists → trees)
 
 ---
 
