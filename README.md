@@ -105,8 +105,7 @@ Dense + BM25 + Reciprocal Rank Fusion, semantic caching and conversation memory.
 
 | | |
 |---|---|
-| 🏁 **Finalist** | IIT Madras National Road Safety Hackathon 2026 |
-| 🥉 **2nd Runner-Up** | IIITM Hackathon 2026 |
+| 🥉 **2nd Runner-Up** | RCE Hackathon 2026 |
 | 🥇 **Winner** | Techy Freezy · Voyage'25 |
 | 🎯 **Stage 2** | ET Times Hackathon |
 | ⭐ **Award** | Luminary Award 2025–26 (department) |
@@ -120,7 +119,7 @@ Dense + BM25 + Reciprocal Rank Fusion, semantic caching and conversation memory.
 - 🔐 **Cybersecurity Virtual Intern** — Cisco
 - 💻 **Technical Team** — CODE HUB Sathyabama
 - 👩‍💻 **Management Team** — ACM-W SIST
-- 🚀 **Student Coordinator** — Sathyabama Startup Cell (building the **SHELIX 2026** national women's innovation hackathon site)
+- 🚀 **Student Coordinator** — Sathyabama Startup Cell (built the **SHELIX 2026** national women's innovation hackathon site)
 
 ---
 
