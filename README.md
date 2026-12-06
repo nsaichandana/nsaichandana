@@ -20,8 +20,8 @@
 CS Engineering student at **Sathyabama Institute of Science and Technology, Chennai** (class of 2028).
 I care more about *understanding how things work* than collecting a long list of technologies — and I ship things people can actually open and use.
 
-- 🚑 Built **RoadSOS**, a road-emergency PWA — **Finalist, IIT Madras National Road Safety Hackathon 2026**
-- 🥉 **2nd Runner-Up**, IIITM Hackathon 2026
+- 🚑 Built **RoadSOS**, a road-emergency PWA — **For IIT Madras National Road Safety Hackathon 2026**
+- 🥉 **2nd Runner-Up**,  Hackathon 2026
 - 🏆 Won **Techy Freezy** at Voyage'25 · **Luminary Award 2025–26** (department)
 - 🌱 Currently leveling up on **Java, DSA and backend systems**, aiming for an SDE role
 
