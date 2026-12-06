@@ -27,7 +27,7 @@ I care more about understanding how a system works than about the length of my t
 
 Emergency decision platform for road accidents. Team project (team CRASH PREVENTERS), built for the IIT Madras National Road Safety Hackathon 2026.
 
-| | |
+| Field | Detail |
 |---|---|
 | Problem | Navigation apps show locations, but a person in an emergency needs to know what to do and where to go. |
 | Approach | Gemini 2.0 Flash classifies the emergency and its severity, then routes to the right kind of care (trauma, cardiac, neurology, burns) and finds hospitals, police, mechanics and towing nearby. |
@@ -40,7 +40,7 @@ Emergency decision platform for road accidents. Team project (team CRASH PREVENT
 
 An agent that finds ambiguity in a software requirement, asks targeted questions instead of guessing, and produces a structured specification.
 
-| | |
+| Field | Detail |
 |---|---|
 | Problem | AI systems silently fill gaps in vague requirements with assumptions that may not match what the user meant. |
 | Approach | A staged LangGraph workflow: analyse the request, assess which uncertainties matter, ask focused questions, re-analyse after each answer, and keep unresolved behaviour explicit in the final specification. |
@@ -52,7 +52,7 @@ An agent that finds ambiguity in a software requirement, asks targeted questions
 
 A text classifier that labels social media posts as hate speech, offensive language or neither.
 
-| | |
+| Field | Detail |
 |---|---|
 | Problem | Hate speech is a small minority of posts, so a standard classifier can score well overall while missing it. |
 | Approach | Compared 5 models on 24,783 tweets and applied class-weighted loss to DistilBERT to improve minority-class detection. |
@@ -64,7 +64,7 @@ A text classifier that labels social media posts as hate speech, offensive langu
 
 A platform for municipal corporations to manage complaints that arrive from citizens, ward offices, staff and news sources, where the same issue is often reported several times.
 
-| | |
+| Field | Detail |
 |---|---|
 | Problem | Duplicate reports lead to duplicate records, delayed action and wasted effort. |
 | Built | Live dashboard, searchable and filterable reports, issue and assignment tracking, analytics, and a normalised PostgreSQL schema |
@@ -78,50 +78,50 @@ A platform for municipal corporations to manage complaints that arrive from citi
 
 **Languages**
 
-<img src="https://img.shields.io/badge/JavaScript-0F172A?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
-<img src="https://img.shields.io/badge/TypeScript-0F172A?style=for-the-badge&logo=typescript&logoColor=3178C6" />
-<img src="https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=3776AB" />
-<img src="https://img.shields.io/badge/Java-0F172A?style=for-the-badge&logo=openjdk&logoColor=ED8B00" />
-<img src="https://img.shields.io/badge/HTML-0F172A?style=for-the-badge&logo=html5&logoColor=E34F26" />
-<img src="https://img.shields.io/badge/CSS-0F172A?style=for-the-badge&logo=css3&logoColor=1572B6" />
+![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![Python](https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=3776AB)
+![Java](https://img.shields.io/badge/Java-0F172A?style=for-the-badge&logo=openjdk&logoColor=ED8B00)
+![HTML](https://img.shields.io/badge/HTML-0F172A?style=for-the-badge&logo=html5&logoColor=E34F26)
+![CSS](https://img.shields.io/badge/CSS-0F172A?style=for-the-badge&logo=css3&logoColor=1572B6)
 
 **Frontend**
 
-<img src="https://img.shields.io/badge/React-0F172A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" />
-<img src="https://img.shields.io/badge/Bootstrap-0F172A?style=for-the-badge&logo=bootstrap&logoColor=7952B3" />
-<img src="https://img.shields.io/badge/Vite-0F172A?style=for-the-badge&logo=vite&logoColor=646CFF" />
+![React](https://img.shields.io/badge/React-0F172A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-0F172A?style=for-the-badge&logo=bootstrap&logoColor=7952B3)
+![Vite](https://img.shields.io/badge/Vite-0F172A?style=for-the-badge&logo=vite&logoColor=646CFF)
 
 **Backend and data**
 
-<img src="https://img.shields.io/badge/Node.js-0F172A?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" />
-<img src="https://img.shields.io/badge/Express-0F172A?style=for-the-badge&logo=express&logoColor=E2E8F0" />
-<img src="https://img.shields.io/badge/MongoDB-0F172A?style=for-the-badge&logo=mongodb&logoColor=47A248" />
-<img src="https://img.shields.io/badge/PostgreSQL-0F172A?style=for-the-badge&logo=postgresql&logoColor=4169E1" />
-<img src="https://img.shields.io/badge/MySQL-0F172A?style=for-the-badge&logo=mysql&logoColor=4479A1" />
-<img src="https://img.shields.io/badge/Supabase-0F172A?style=for-the-badge&logo=supabase&logoColor=3ECF8E" />
-<img src="https://img.shields.io/badge/Firebase-0F172A?style=for-the-badge&logo=firebase&logoColor=FFCA28" />
+![Node.js](https://img.shields.io/badge/Node.js-0F172A?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E)
+![Express](https://img.shields.io/badge/Express-0F172A?style=for-the-badge&logo=express&logoColor=E2E8F0)
+![MongoDB](https://img.shields.io/badge/MongoDB-0F172A?style=for-the-badge&logo=mongodb&logoColor=47A248)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0F172A?style=for-the-badge&logo=postgresql&logoColor=4169E1)
+![MySQL](https://img.shields.io/badge/MySQL-0F172A?style=for-the-badge&logo=mysql&logoColor=4479A1)
+![Supabase](https://img.shields.io/badge/Supabase-0F172A?style=for-the-badge&logo=supabase&logoColor=3ECF8E)
+![Firebase](https://img.shields.io/badge/Firebase-0F172A?style=for-the-badge&logo=firebase&logoColor=FFCA28)
 
 **AI, agents and machine learning**
 
-<img src="https://img.shields.io/badge/Gemini_API-0F172A?style=for-the-badge&logo=googlegemini&logoColor=8E75B2" />
-<img src="https://img.shields.io/badge/LangGraph-0F172A?style=for-the-badge&logo=langchain&logoColor=1C9C7E" />
-<img src="https://img.shields.io/badge/Ollama-0F172A?style=for-the-badge&logo=ollama&logoColor=E2E8F0" />
-<img src="https://img.shields.io/badge/PyTorch-0F172A?style=for-the-badge&logo=pytorch&logoColor=EE4C2C" />
-<img src="https://img.shields.io/badge/Hugging_Face-0F172A?style=for-the-badge&logo=huggingface&logoColor=FFD21E" />
-<img src="https://img.shields.io/badge/scikit--learn-0F172A?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" />
-<img src="https://img.shields.io/badge/Pandas-0F172A?style=for-the-badge&logo=pandas&logoColor=E70488" />
-<img src="https://img.shields.io/badge/NumPy-0F172A?style=for-the-badge&logo=numpy&logoColor=4DABCF" />
-<img src="https://img.shields.io/badge/Streamlit-0F172A?style=for-the-badge&logo=streamlit&logoColor=FF4B4B" />
-<img src="https://img.shields.io/badge/Pydantic-0F172A?style=for-the-badge&logo=pydantic&logoColor=E92063" />
+![Gemini API](https://img.shields.io/badge/Gemini_API-0F172A?style=for-the-badge&logo=googlegemini&logoColor=8E75B2)
+![LangGraph](https://img.shields.io/badge/LangGraph-0F172A?style=for-the-badge&logo=langchain&logoColor=1C9C7E)
+![Ollama](https://img.shields.io/badge/Ollama-0F172A?style=for-the-badge&logo=ollama&logoColor=E2E8F0)
+![PyTorch](https://img.shields.io/badge/PyTorch-0F172A?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-0F172A?style=for-the-badge&logo=huggingface&logoColor=FFD21E)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-0F172A?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
+![Pandas](https://img.shields.io/badge/Pandas-0F172A?style=for-the-badge&logo=pandas&logoColor=E70488)
+![NumPy](https://img.shields.io/badge/NumPy-0F172A?style=for-the-badge&logo=numpy&logoColor=4DABCF)
+![Streamlit](https://img.shields.io/badge/Streamlit-0F172A?style=for-the-badge&logo=streamlit&logoColor=FF4B4B)
+![Pydantic](https://img.shields.io/badge/Pydantic-0F172A?style=for-the-badge&logo=pydantic&logoColor=E92063)
 
 **Tools and deployment**
 
-<img src="https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=F05032" />
-<img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=E2E8F0" />
-<img src="https://img.shields.io/badge/Pytest-0F172A?style=for-the-badge&logo=pytest&logoColor=0A9EDC" />
-<img src="https://img.shields.io/badge/Netlify-0F172A?style=for-the-badge&logo=netlify&logoColor=00C7B7" />
-<img src="https://img.shields.io/badge/Google_Cloud-0F172A?style=for-the-badge&logo=googlecloud&logoColor=4285F4" />
+![Git](https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=E2E8F0)
+![Pytest](https://img.shields.io/badge/Pytest-0F172A?style=for-the-badge&logo=pytest&logoColor=0A9EDC)
+![Netlify](https://img.shields.io/badge/Netlify-0F172A?style=for-the-badge&logo=netlify&logoColor=00C7B7)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-0F172A?style=for-the-badge&logo=googlecloud&logoColor=4285F4)
 
 ---
 
@@ -156,9 +156,6 @@ A platform for municipal corporations to manage complaints that arrive from citi
 ## Activity
 
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=nsaichandana&show_icons=true&hide_border=true&bg_color=0F172A&title_color=E2E8F0&text_color=94A3B8&icon_color=94A3B8&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nsaichandana&layout=compact&hide_border=true&bg_color=0F172A&title_color=E2E8F0&text_color=94A3B8" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nsaichandana/nsaichandana/output/github-snake-dark.svg" />
