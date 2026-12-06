@@ -19,6 +19,23 @@ GITHUB        nsaichandana
 
 I care more about understanding how a system works than about the length of my technology list. I build projects that can be opened and used, then take them apart to see where they break.
 
+<p align="center">
+<a href="#at-a-glance">At a glance</a> &nbsp;/&nbsp;
+<a href="#selected-work">Selected work</a> &nbsp;/&nbsp;
+<a href="#technical-stack">Technical stack</a> &nbsp;/&nbsp;
+<a href="#recognition">Recognition</a> &nbsp;/&nbsp;
+<a href="#experience-and-community">Experience</a> &nbsp;/&nbsp;
+<a href="#contact">Contact</a>
+</p>
+
+---
+
+## At a glance
+
+| 21+ | 372 | 24,783 | 90.7% |
+|:---:|:---:|:---:|:---:|
+| countries supported by RoadSOS | automated tests passing in the Intent Clarification Agent | tweets used to train the hate-speech classifier | accuracy of the weighted DistilBERT model |
+
 ---
 
 ## Selected work
@@ -36,6 +53,24 @@ Emergency decision platform for road accidents. Team project (team CRASH PREVENT
 | Stack | React, TypeScript, Vite, Tailwind CSS, Gemini API, Firebase, Leaflet, Overpass API, Workbox PWA |
 | Links | [Live demo](https://roadhack.netlify.app) · [Repository](https://github.com/nsaichandana/roadside-rescue) |
 
+<details>
+<summary>How it works</summary>
+
+```mermaid
+flowchart LR
+  A["Emergency description"] --> B["Gemini analysis"]
+  B --> C["Severity and classification"]
+  B -. "AI unavailable" .-> FB["Fallback engine"]
+  FB --> C
+  C --> D["Hospital hint"]
+  D --> E["Location engine: Overpass, Nominatim"]
+  E --> F["Resource discovery"]
+  F --> G["Ranking by distance and relevance"]
+  G --> H["Recommended action plan"]
+```
+
+</details>
+
 ### 02  Intent Clarification Agent
 
 An agent that finds ambiguity in a software requirement, asks targeted questions instead of guessing, and produces a structured specification.
@@ -47,6 +82,25 @@ An agent that finds ambiguity in a software requirement, asks targeted questions
 | Quality | Schema and rule-based validation of coverage and consistency, evaluation datasets, and 372 passing automated tests |
 | Stack | Python, LangGraph, Ollama (local LLMs), Streamlit, Pydantic, Pytest |
 | Links | [Repository](https://github.com/nsaichandana/intent-clarification-agent) |
+
+<details>
+<summary>How it works</summary>
+
+```mermaid
+flowchart LR
+  A["User requirement"] --> B["Requirement analysis"]
+  B --> C["Materiality assessment"]
+  C --> D["Audit and decision validation"]
+  D --> E["Question selection"]
+  E --> F["Ask user, receive answer"]
+  F --> G["Reanalyse decisions"]
+  G -- "more clarification needed" --> E
+  G --> H["Final specification"]
+  H --> I["Validation and coverage checks"]
+  I --> J["Structured requirement specification"]
+```
+
+</details>
 
 ### 03  Hate-Speech Detector
 
@@ -60,6 +114,24 @@ A text classifier that labels social media posts as hate speech, offensive langu
 | Stack | Python, PyTorch, Hugging Face Transformers, scikit-learn, Streamlit |
 | Links | [Live app](https://hate-speechdetection.streamlit.app/) · [Model on Hugging Face](https://huggingface.co/nsaichandana/hate-speech-weighted-distilbert) |
 
+<details>
+<summary>Pipeline</summary>
+
+```mermaid
+flowchart LR
+  A["Raw tweets"] --> B["Cleaning and feature engineering"]
+  B --> C["Train and test split"]
+  C --> D["Logistic Regression, Random Forest, XGBoost"]
+  C --> E["DistilBERT"]
+  E --> F["Weighted DistilBERT"]
+  D --> G["Evaluation and comparison"]
+  F --> G
+  G --> H["Inference system"]
+  H --> I["Streamlit app"]
+```
+
+</details>
+
 ### 04  CivicTrust
 
 A platform for municipal corporations to manage complaints that arrive from citizens, ward offices, staff and news sources, where the same issue is often reported several times.
@@ -72,6 +144,20 @@ A platform for municipal corporations to manage complaints that arrive from citi
 | Stack | React, TypeScript, Tailwind CSS, Supabase, PostgreSQL, Vite |
 | Links | [Repository](https://github.com/nsaichandana/civic-issue-sync) |
 
+<details>
+<summary>Architecture</summary>
+
+```mermaid
+flowchart LR
+  A["Citizens, ward offices, municipality"] --> B["React and TypeScript frontend"]
+  B --> C["Supabase"]
+  C --> D["PostgreSQL"]
+  D --> E["Operations dashboard"]
+  C -. "planned" .-> F["Gemini duplicate detection"]
+```
+
+</details>
+
 ---
 
 ## Technical stack
@@ -79,41 +165,41 @@ A platform for municipal corporations to manage complaints that arrive from citi
 **Languages**
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=for-the-badge&logo=typescript&logoColor=3178C6)
-![Python](https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=3776AB)
+![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=for-the-badge&logo=typescript&logoColor=5AA0E8)
+![Python](https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=FFD43B)
 ![Java](https://img.shields.io/badge/Java-0F172A?style=for-the-badge&logo=openjdk&logoColor=ED8B00)
 ![HTML](https://img.shields.io/badge/HTML-0F172A?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS](https://img.shields.io/badge/CSS-0F172A?style=for-the-badge&logo=css3&logoColor=1572B6)
+![CSS](https://img.shields.io/badge/CSS-0F172A?style=for-the-badge&logo=css3&logoColor=3B9BE8)
 
 **Frontend**
 
 ![React](https://img.shields.io/badge/React-0F172A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-0F172A?style=for-the-badge&logo=bootstrap&logoColor=7952B3)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-0F172A?style=for-the-badge&logo=bootstrap&logoColor=A67EDB)
 ![Vite](https://img.shields.io/badge/Vite-0F172A?style=for-the-badge&logo=vite&logoColor=646CFF)
 
 **Backend and data**
 
-![Node.js](https://img.shields.io/badge/Node.js-0F172A?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E)
+![Node.js](https://img.shields.io/badge/Node.js-0F172A?style=for-the-badge&logo=nodedotjs&logoColor=7FCB6A)
 ![Express](https://img.shields.io/badge/Express-0F172A?style=for-the-badge&logo=express&logoColor=E2E8F0)
 ![MongoDB](https://img.shields.io/badge/MongoDB-0F172A?style=for-the-badge&logo=mongodb&logoColor=47A248)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0F172A?style=for-the-badge&logo=postgresql&logoColor=4169E1)
-![MySQL](https://img.shields.io/badge/MySQL-0F172A?style=for-the-badge&logo=mysql&logoColor=4479A1)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0F172A?style=for-the-badge&logo=postgresql&logoColor=6B9BE8)
+![MySQL](https://img.shields.io/badge/MySQL-0F172A?style=for-the-badge&logo=mysql&logoColor=5BB4D6)
 ![Supabase](https://img.shields.io/badge/Supabase-0F172A?style=for-the-badge&logo=supabase&logoColor=3ECF8E)
 ![Firebase](https://img.shields.io/badge/Firebase-0F172A?style=for-the-badge&logo=firebase&logoColor=FFCA28)
 
 **AI, agents and machine learning**
 
-![Gemini API](https://img.shields.io/badge/Gemini_API-0F172A?style=for-the-badge&logo=googlegemini&logoColor=8E75B2)
-![LangGraph](https://img.shields.io/badge/LangGraph-0F172A?style=for-the-badge&logo=langchain&logoColor=1C9C7E)
+![Gemini API](https://img.shields.io/badge/Gemini_API-0F172A?style=for-the-badge&logo=googlegemini&logoColor=AE9BD6)
+![LangGraph](https://img.shields.io/badge/LangGraph-0F172A?style=for-the-badge&logo=langchain&logoColor=3CCFA9)
 ![Ollama](https://img.shields.io/badge/Ollama-0F172A?style=for-the-badge&logo=ollama&logoColor=E2E8F0)
 ![PyTorch](https://img.shields.io/badge/PyTorch-0F172A?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-0F172A?style=for-the-badge&logo=huggingface&logoColor=FFD21E)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-0F172A?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
-![Pandas](https://img.shields.io/badge/Pandas-0F172A?style=for-the-badge&logo=pandas&logoColor=E70488)
+![Pandas](https://img.shields.io/badge/Pandas-0F172A?style=for-the-badge&logo=pandas&logoColor=F25CAE)
 ![NumPy](https://img.shields.io/badge/NumPy-0F172A?style=for-the-badge&logo=numpy&logoColor=4DABCF)
 ![Streamlit](https://img.shields.io/badge/Streamlit-0F172A?style=for-the-badge&logo=streamlit&logoColor=FF4B4B)
-![Pydantic](https://img.shields.io/badge/Pydantic-0F172A?style=for-the-badge&logo=pydantic&logoColor=E92063)
+![Pydantic](https://img.shields.io/badge/Pydantic-0F172A?style=for-the-badge&logo=pydantic&logoColor=F5557F)
 
 **Tools and deployment**
 
@@ -169,7 +255,7 @@ A platform for municipal corporations to manage complaints that arrive from citi
 
 ## Contact
 
-<a href="https://www.linkedin.com/in/nunna-saichandana-8ab188326/"><img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=0A66C2" /></a>
+<a href="https://www.linkedin.com/in/nunna-saichandana-8ab188326/"><img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=3B9BE8" /></a>
 <a href="https://github.com/nsaichandana"><img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=E2E8F0" /></a>
 <a href="mailto:nsaichandana2006@gmail.com"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=EA4335" /></a>
 
