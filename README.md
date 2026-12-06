@@ -1,183 +1,183 @@
-<!-- ============ HEADER ============ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Saichandana%20N.&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Builder%20%C2%B7%20CSE%20Student%20%C2%B7%20Class%20of%202028&descSize=18&descAlignY=58" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:0F172A,100:334155&height=230&section=header&text=Saichandana%20Nunna&fontSize=54&fontColor=E2E8F0&fontAlignY=42&desc=Computer%20Science%20Engineering%20%C2%B7%20Class%20of%202028&descSize=16&descColor=94A3B8&descAlignY=62" width="100%" alt="Saichandana Nunna" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=640&lines=I+build+things%2C+break+them%2C+and+learn+why;Java%2C+MERN+%26+AI+agents+%E2%80%94+always+learning;Built+a+road-emergency+PWA+%F0%9F%9A%91;Gemini+Student+Ambassador+%E2%9C%A8" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1400&color=94A3B8&center=true&vCenter=true&width=640&lines=I+build+things%2C+break+them%2C+and+learn+why;Full-stack+development+%C2%B7+AI+agents+%C2%B7+applied+NLP;Aiming+for+SDE+roles+at+product-based+companies" alt="Typing SVG" /></a>
+
+</div>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=nsaichandana&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS" alt="views" />
-<a href="https://www.linkedin.com/in/nunna-saichandana-8ab188326/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:nsaichandana2006@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+```text
+NAME          Nunna Saichandana
+STUDYING      B.E. Computer Science Engineering
+INSTITUTION   Sathyabama Institute of Science and Technology, Chennai
+GRADUATION    2028
+FOCUS         Full-stack web, AI agents, applied NLP
+GITHUB        nsaichandana
+```
 
-</div>
-
----
-
-## 👋 About me
-
-CS Engineering student at **Sathyabama Institute of Science and Technology, Chennai** (class of 2028).
-I care more about *understanding how things work* than collecting a long list of technologies — and I ship things people can actually open and use.
-
-- 🚑 Built **RoadSOS**, a road-emergency response PWA, for the **IIT Madras National Road Safety Hackathon 2026**
-- 🥉 **2nd Runner-Up**, RCE Hackathon 2026
-- 🏆 Won **Techy Freezy** at Voyage'25 · **Luminary Award 2025–26** (department)
-- 🌱 Currently leveling up on **Java, DSA and backend systems**, aiming for an SDE role
+I care more about understanding how a system works than about the length of my technology list. I build projects that can be opened and used, then take them apart to see where they break.
 
 ---
 
-## 🚀 Featured projects
+## Selected work
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### 01  RoadSOS
 
-### 🚑 [RoadSOS](https://roadhack.netlify.app)
-**Road-emergency response PWA**
-
-Finds nearby hospitals using OpenStreetMap/Overpass with multi-radius search, routes to the right hospital type by injury, falls back to offline SMS/WhatsApp, and shows **Gemini-powered triage cards**.
-
-
-[🔗 Live demo](https://roadhack.netlify.app)
-
-</td>
-<td width="50%" valign="top">
-
-### 🏛️ CivicTrust
-**Municipal operations platform**
-
-Full PostgreSQL schema across five modules. Gemini acts *only* as a feature extractor feeding a **transparent scoring engine** — AI that stays explainable.
-
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🧠 Hate-Speech Detector
-**Weighted DistilBERT classifier**
-
-**90.7% accuracy · 0.776 macro-F1** on the Davidson dataset. Deployed on HuggingFace and Streamlit.
-
-
-
-</td>
-<td width="50%" valign="top">
-
-### 🤖 [Intent Clarification Agent](https://github.com/nsaichandana/intent-clarification-agent)
-**AI agent that turns vague requirements into clear specs**
-
-Spots ambiguity in a user's request, asks targeted clarification questions instead of guessing, and generates a structured specification with acceptance criteria. Runs on local LLMs with validation rules and **372 passing automated tests**.
-
-`Python` `LangGraph` `Ollama` `Streamlit` `Pydantic` `Pytest`
-
-[🔗 Repository](https://github.com/nsaichandana/intent-clarification-agent)
-
-</td>
-</tr>
-</table>
-
----
-
-## 🛠️ Tech stack
-
-<table>
-<tr>
-<td width="170"><b>💬 Languages</b></td>
-<td><img src="https://skillicons.dev/icons?i=js,python,java" /></td>
-</tr>
-<tr>
-<td><b>🎨 Frontend</b></td>
-<td><img src="https://skillicons.dev/icons?i=html,css,bootstrap,react" /></td>
-</tr>
-<tr>
-<td><b>⚙️ MERN Stack</b></td>
-<td><img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs" /></td>
-</tr>
-<tr>
-<td><b>🗄️ Databases</b></td>
-<td><img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres" /></td>
-</tr>
-<tr>
-<td><b>🤖 AI &amp; Agents</b></td>
-<td>
-<img src="https://img.shields.io/badge/AI_Agents-7c3aed?style=for-the-badge&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-<img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white" />
-</td>
-</tr>
-<tr>
-<td><b>🧰 Tools</b></td>
-<td><img src="https://skillicons.dev/icons?i=git,github,pytest" /></td>
-</tr>
-</table>
-
----
-
-## 🏅 Hackathons & recognition
+Emergency decision platform for road accidents. Team project (team CRASH PREVENTERS), built for the IIT Madras National Road Safety Hackathon 2026.
 
 | | |
 |---|---|
-| 🥉 **2nd Runner-Up** | RCE Hackathon 2026 |
-| 🥇 **Winner** | Techy Freezy · Voyage'25 |
-| 🎯 **Stage 2** | ET Times Hackathon |
-| ⭐ **Award** | Luminary Award 2025–26 (department) |
-| 🌐 **Program** | Gemini Student Ambassador |
+| Problem | Navigation apps show locations, but a person in an emergency needs to know what to do and where to go. |
+| Approach | Gemini 2.0 Flash classifies the emergency and its severity, then routes to the right kind of care (trauma, cardiac, neurology, burns) and finds hospitals, police, mechanics and towing nearby. |
+| Scale | 21+ countries, 26 verified trauma centres, search radius up to 30 km, 12 reliability layers, 8 offline features |
+| Resilience | SOS alerts over SMS and WhatsApp, a retry queue, cached location and resources, and first-aid guidance that works offline |
+| Stack | React, TypeScript, Vite, Tailwind CSS, Gemini API, Firebase, Leaflet, Overpass API, Workbox PWA |
+| Links | [Live demo](https://roadhack.netlify.app) · [Repository](https://github.com/nsaichandana/roadside-rescue) |
+
+### 02  Intent Clarification Agent
+
+An agent that finds ambiguity in a software requirement, asks targeted questions instead of guessing, and produces a structured specification.
+
+| | |
+|---|---|
+| Problem | AI systems silently fill gaps in vague requirements with assumptions that may not match what the user meant. |
+| Approach | A staged LangGraph workflow: analyse the request, assess which uncertainties matter, ask focused questions, re-analyse after each answer, and keep unresolved behaviour explicit in the final specification. |
+| Quality | Schema and rule-based validation of coverage and consistency, evaluation datasets, and 372 passing automated tests |
+| Stack | Python, LangGraph, Ollama (local LLMs), Streamlit, Pydantic, Pytest |
+| Links | [Repository](https://github.com/nsaichandana/intent-clarification-agent) |
+
+### 03  Hate-Speech Detector
+
+A text classifier that labels social media posts as hate speech, offensive language or neither.
+
+| | |
+|---|---|
+| Problem | Hate speech is a small minority of posts, so a standard classifier can score well overall while missing it. |
+| Approach | Compared 5 models on 24,783 tweets and applied class-weighted loss to DistilBERT to improve minority-class detection. |
+| Result | 90.7% accuracy, 0.776 macro-F1, 0.798 balanced accuracy |
+| Stack | Python, PyTorch, Hugging Face Transformers, scikit-learn, Streamlit |
+| Links | [Live app](https://hate-speechdetection.streamlit.app/) · [Model on Hugging Face](https://huggingface.co/nsaichandana/hate-speech-weighted-distilbert) |
+
+### 04  CivicTrust
+
+A platform for municipal corporations to manage complaints that arrive from citizens, ward offices, staff and news sources, where the same issue is often reported several times.
+
+| | |
+|---|---|
+| Problem | Duplicate reports lead to duplicate records, delayed action and wasted effort. |
+| Built | Live dashboard, searchable and filterable reports, issue and assignment tracking, analytics, and a normalised PostgreSQL schema |
+| Planned | Gemini-based duplicate detection, issue grouping and priority prediction |
+| Stack | React, TypeScript, Tailwind CSS, Supabase, PostgreSQL, Vite |
+| Links | [Repository](https://github.com/nsaichandana/civic-issue-sync) |
 
 ---
 
-## 🤝 Community & experience
+## Technical stack
 
-- 💼 **Web Developer Intern** — Apixy Solutions (3D/WebGL frontend for a real client)
-- 🔐 **Cybersecurity Virtual Intern** — Cisco
-- 💻 **Technical Team** — CODE HUB Sathyabama: worked on the **Projects page** of the club website ([repo](https://github.com/NavaneethJ03/CodeHubWebsite_dev))
-- 👩‍💻 **Management Team** — ACM-W SIST
-- 🚀 **Student Coordinator** — Sathyabama Startup Cell (built the **SHELIX 2026** national women's innovation hackathon site)
+**Languages**
+
+<img src="https://img.shields.io/badge/JavaScript-0F172A?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
+<img src="https://img.shields.io/badge/TypeScript-0F172A?style=for-the-badge&logo=typescript&logoColor=3178C6" />
+<img src="https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=3776AB" />
+<img src="https://img.shields.io/badge/Java-0F172A?style=for-the-badge&logo=openjdk&logoColor=ED8B00" />
+<img src="https://img.shields.io/badge/HTML-0F172A?style=for-the-badge&logo=html5&logoColor=E34F26" />
+<img src="https://img.shields.io/badge/CSS-0F172A?style=for-the-badge&logo=css3&logoColor=1572B6" />
+
+**Frontend**
+
+<img src="https://img.shields.io/badge/React-0F172A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" />
+<img src="https://img.shields.io/badge/Bootstrap-0F172A?style=for-the-badge&logo=bootstrap&logoColor=7952B3" />
+<img src="https://img.shields.io/badge/Vite-0F172A?style=for-the-badge&logo=vite&logoColor=646CFF" />
+
+**Backend and data**
+
+<img src="https://img.shields.io/badge/Node.js-0F172A?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" />
+<img src="https://img.shields.io/badge/Express-0F172A?style=for-the-badge&logo=express&logoColor=E2E8F0" />
+<img src="https://img.shields.io/badge/MongoDB-0F172A?style=for-the-badge&logo=mongodb&logoColor=47A248" />
+<img src="https://img.shields.io/badge/PostgreSQL-0F172A?style=for-the-badge&logo=postgresql&logoColor=4169E1" />
+<img src="https://img.shields.io/badge/MySQL-0F172A?style=for-the-badge&logo=mysql&logoColor=4479A1" />
+<img src="https://img.shields.io/badge/Supabase-0F172A?style=for-the-badge&logo=supabase&logoColor=3ECF8E" />
+<img src="https://img.shields.io/badge/Firebase-0F172A?style=for-the-badge&logo=firebase&logoColor=FFCA28" />
+
+**AI, agents and machine learning**
+
+<img src="https://img.shields.io/badge/Gemini_API-0F172A?style=for-the-badge&logo=googlegemini&logoColor=8E75B2" />
+<img src="https://img.shields.io/badge/LangGraph-0F172A?style=for-the-badge&logo=langchain&logoColor=1C9C7E" />
+<img src="https://img.shields.io/badge/Ollama-0F172A?style=for-the-badge&logo=ollama&logoColor=E2E8F0" />
+<img src="https://img.shields.io/badge/PyTorch-0F172A?style=for-the-badge&logo=pytorch&logoColor=EE4C2C" />
+<img src="https://img.shields.io/badge/Hugging_Face-0F172A?style=for-the-badge&logo=huggingface&logoColor=FFD21E" />
+<img src="https://img.shields.io/badge/scikit--learn-0F172A?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" />
+<img src="https://img.shields.io/badge/Pandas-0F172A?style=for-the-badge&logo=pandas&logoColor=E70488" />
+<img src="https://img.shields.io/badge/NumPy-0F172A?style=for-the-badge&logo=numpy&logoColor=4DABCF" />
+<img src="https://img.shields.io/badge/Streamlit-0F172A?style=for-the-badge&logo=streamlit&logoColor=FF4B4B" />
+<img src="https://img.shields.io/badge/Pydantic-0F172A?style=for-the-badge&logo=pydantic&logoColor=E92063" />
+
+**Tools and deployment**
+
+<img src="https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=F05032" />
+<img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=E2E8F0" />
+<img src="https://img.shields.io/badge/Pytest-0F172A?style=for-the-badge&logo=pytest&logoColor=0A9EDC" />
+<img src="https://img.shields.io/badge/Netlify-0F172A?style=for-the-badge&logo=netlify&logoColor=00C7B7" />
+<img src="https://img.shields.io/badge/Google_Cloud-0F172A?style=for-the-badge&logo=googlecloud&logoColor=4285F4" />
 
 ---
 
-## 📊 GitHub stats
+## Recognition
+
+| Year | Recognition |
+|---|---|
+| 2026 | 2nd Runner-Up, RCE Hackathon 2026 |
+| 2026 | Stage 2, ET Times Hackathon |
+| 2025 | Winner, Techy Freezy, Voyage'25 |
+| 2025 to 26 | Luminary Award, department |
+| Ongoing | Gemini Student Ambassador |
+
+## Experience and community
+
+| Role | Organisation | Notes |
+|---|---|---|
+| Web Developer Intern | Apixy Solutions | 3D/WebGL frontend for a real client |
+| Cybersecurity Virtual Intern | Cisco | Security concepts and threat identification |
+| Technical Team | CODE HUB Sathyabama | Worked on the Projects page of the club website ([repo](https://github.com/NavaneethJ03/CodeHubWebsite_dev)) |
+| Management Team | ACM-W SIST | |
+| Student Coordinator | Sathyabama Startup Cell | Built the website for SHELIX 2026, a national women's innovation hackathon |
+
+## Currently
+
+- Java OOP fundamentals and backend mini projects with SQL
+- DSA topic by topic on LeetCode, from arrays to linked lists to trees
+- Building with AI agents and local LLMs
+
+---
+
+## Activity
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=nsaichandana&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nsaichandana&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-
-<img src="https://streak-stats.demolab.com?user=nsaichandana&theme=tokyonight&hide_border=true&background=0d1117" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nsaichandana&theme=tokyo-night&hide_border=true&area=true&bg_color=0d1117" width="100%" />
-
-</div>
-
-### 🐍 Contribution snake
-
-<div align="center">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=nsaichandana&show_icons=true&hide_border=true&bg_color=0F172A&title_color=E2E8F0&text_color=94A3B8&icon_color=94A3B8&count_private=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nsaichandana&layout=compact&hide_border=true&bg_color=0F172A&title_color=E2E8F0&text_color=94A3B8" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nsaichandana/nsaichandana/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nsaichandana/nsaichandana/output/github-snake.svg" />
-  <img alt="snake" src="https://raw.githubusercontent.com/nsaichandana/nsaichandana/output/github-snake.svg" />
+  <img alt="Contribution graph" src="https://raw.githubusercontent.com/nsaichandana/nsaichandana/output/github-snake.svg" />
 </picture>
 
 </div>
 
 ---
 
-## 🌱 Currently
+## Contact
 
-- 📚 Learning **Java OOP fundamentals** and building backend mini projects with SQL
-- 🤖 Building with **AI agents** and local LLMs
-- 🧮 Solving **DSA topic-wise** on LeetCode (arrays → linked lists → trees)
-
----
+<a href="https://www.linkedin.com/in/nunna-saichandana-8ab188326/"><img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=0A66C2" /></a>
+<a href="https://github.com/nsaichandana"><img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=E2E8F0" /></a>
+<a href="mailto:nsaichandana2006@gmail.com"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=EA4335" /></a>
 
 <div align="center">
 
-*"I build things, break them, and figure out why."*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=110&section=footer" width="100%" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:334155,100:0F172A&height=90&section=footer" width="100%" alt="" />
 
 </div>
