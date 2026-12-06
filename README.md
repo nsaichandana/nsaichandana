@@ -1,46 +1,58 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=slice&color=0:0F172A,100:334155&height=230&section=header&text=Saichandana%20Nunna&fontSize=54&fontColor=E2E8F0&fontAlignY=42&desc=Computer%20Science%20Engineering%20%C2%B7%20Class%20of%202028&descSize=16&descColor=94A3B8&descAlignY=62" width="100%" alt="Saichandana Nunna" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0B1220&height=110&section=header&text=saichandana%40sathyabama%3A~%24&fontSize=34&fontColor=60A5FA&fontAlign=50&fontAlignY=50" width="100%" alt="saichandana@sathyabama:~$" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1400&color=94A3B8&center=true&vCenter=true&width=640&lines=I+build+things%2C+break+them%2C+and+learn+why;Full-stack+development+%C2%B7+AI+agents+%C2%B7+applied+NLP;Aiming+for+SDE+roles+at+product-based+companies" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3500&pause=1200&color=60A5FA&center=true&vCenter=true&width=640&lines=%24+build+things%2C+break+them%2C+learn+why;%24+full-stack+%C2%B7+ai+agents+%C2%B7+applied+nlp;%24+aiming+for+SDE+roles+at+product-based+companies" alt="Typing SVG" /></a>
 
 </div>
 
 <br/>
 
-```text
-NAME          Nunna Saichandana
-STUDYING      B.E. Computer Science Engineering
-INSTITUTION   Sathyabama Institute of Science and Technology, Chennai
-GRADUATION    2028
-FOCUS         Full-stack web, AI agents, applied NLP
-GITHUB        nsaichandana
+```console
+$ whoami
+nunna saichandana
+
+$ cat profile.conf
+studying      B.E. Computer Science Engineering
+institution   Sathyabama Institute of Science and Technology, Chennai
+graduation    2028
+focus         full-stack web, AI agents, applied NLP
+github        nsaichandana
 ```
 
 I care more about understanding how a system works than about the length of my technology list. I build projects that can be opened and used, then take them apart to see where they break.
 
 <p align="center">
-<a href="#at-a-glance">At a glance</a> &nbsp;/&nbsp;
-<a href="#selected-work">Selected work</a> &nbsp;/&nbsp;
-<a href="#technical-stack">Technical stack</a> &nbsp;/&nbsp;
-<a href="#recognition">Recognition</a> &nbsp;/&nbsp;
-<a href="#experience-and-community">Experience</a> &nbsp;/&nbsp;
-<a href="#contact">Contact</a>
+<a href="#metrics">metrics</a> &nbsp;|&nbsp;
+<a href="#projects">projects</a> &nbsp;|&nbsp;
+<a href="#stack">stack</a> &nbsp;|&nbsp;
+<a href="#recognition">recognition</a> &nbsp;|&nbsp;
+<a href="#experience">experience</a> &nbsp;|&nbsp;
+<a href="#contact">contact</a>
 </p>
 
 ---
 
-## At a glance
+## Metrics
 
-| 21+ | 372 | 24,783 | 90.7% |
-|:---:|:---:|:---:|:---:|
-| countries supported by RoadSOS | automated tests passing in the Intent Clarification Agent | tweets used to train the hate-speech classifier | accuracy of the weighted DistilBERT model |
+```console
+$ cat metrics.txt
+countries supported (RoadSOS)                    21+
+automated tests passing (Intent Agent)           372
+tweets analysed (hate-speech classifier)         24,783
+classifier accuracy (weighted DistilBERT)        90.7%
+```
 
 ---
 
-## Selected work
+## Projects
 
-### 01  RoadSOS
+```console
+$ ls projects/
+roadsos/   intent-clarification-agent/   hate-speech-detector/   civictrust/
+```
+
+### `roadsos/`
 
 Emergency decision platform for road accidents. Team project (team CRASH PREVENTERS), built for the IIT Madras National Road Safety Hackathon 2026.
 
@@ -51,10 +63,10 @@ Emergency decision platform for road accidents. Team project (team CRASH PREVENT
 | Scale | 21+ countries, 26 verified trauma centres, search radius up to 30 km, 12 reliability layers, 8 offline features |
 | Resilience | SOS alerts over SMS and WhatsApp, a retry queue, cached location and resources, and first-aid guidance that works offline |
 | Stack | React, TypeScript, Vite, Tailwind CSS, Gemini API, Firebase, Leaflet, Overpass API, Workbox PWA |
-| Links | [Live demo](https://roadhack.netlify.app) · [Repository](https://github.com/nsaichandana/roadside-rescue) |
+| Links | [Live demo](https://roadhack.netlify.app) / [Repository](https://github.com/nsaichandana/roadside-rescue) |
 
 <details>
-<summary>How it works</summary>
+<summary><code>$ roadsos --trace</code></summary>
 
 ```mermaid
 flowchart LR
@@ -71,7 +83,7 @@ flowchart LR
 
 </details>
 
-### 02  Intent Clarification Agent
+### `intent-clarification-agent/`
 
 An agent that finds ambiguity in a software requirement, asks targeted questions instead of guessing, and produces a structured specification.
 
@@ -84,7 +96,7 @@ An agent that finds ambiguity in a software requirement, asks targeted questions
 | Links | [Repository](https://github.com/nsaichandana/intent-clarification-agent) |
 
 <details>
-<summary>How it works</summary>
+<summary><code>$ intent-agent --trace</code></summary>
 
 ```mermaid
 flowchart LR
@@ -102,7 +114,7 @@ flowchart LR
 
 </details>
 
-### 03  Hate-Speech Detector
+### `hate-speech-detector/`
 
 A text classifier that labels social media posts as hate speech, offensive language or neither.
 
@@ -112,10 +124,10 @@ A text classifier that labels social media posts as hate speech, offensive langu
 | Approach | Compared 5 models on 24,783 tweets and applied class-weighted loss to DistilBERT to improve minority-class detection. |
 | Result | 90.7% accuracy, 0.776 macro-F1, 0.798 balanced accuracy |
 | Stack | Python, PyTorch, Hugging Face Transformers, scikit-learn, Streamlit |
-| Links | [Live app](https://hate-speechdetection.streamlit.app/) · [Model on Hugging Face](https://huggingface.co/nsaichandana/hate-speech-weighted-distilbert) |
+| Links | [Live app](https://hate-speechdetection.streamlit.app/) / [Model on Hugging Face](https://huggingface.co/nsaichandana/hate-speech-weighted-distilbert) |
 
 <details>
-<summary>Pipeline</summary>
+<summary><code>$ classifier --pipeline</code></summary>
 
 ```mermaid
 flowchart LR
@@ -132,7 +144,7 @@ flowchart LR
 
 </details>
 
-### 04  CivicTrust
+### `civictrust/`
 
 A platform for municipal corporations to manage complaints that arrive from citizens, ward offices, staff and news sources, where the same issue is often reported several times.
 
@@ -145,7 +157,7 @@ A platform for municipal corporations to manage complaints that arrive from citi
 | Links | [Repository](https://github.com/nsaichandana/civic-issue-sync) |
 
 <details>
-<summary>Architecture</summary>
+<summary><code>$ civictrust --architecture</code></summary>
 
 ```mermaid
 flowchart LR
@@ -160,68 +172,79 @@ flowchart LR
 
 ---
 
-## Technical stack
+## Stack
 
-**Languages**
+```console
+$ ls stack/
+```
 
-![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=for-the-badge&logo=typescript&logoColor=5AA0E8)
-![Python](https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=FFD43B)
-![Java](https://img.shields.io/badge/Java-0F172A?style=for-the-badge&logo=openjdk&logoColor=ED8B00)
-![HTML](https://img.shields.io/badge/HTML-0F172A?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS](https://img.shields.io/badge/CSS-0F172A?style=for-the-badge&logo=css3&logoColor=3B9BE8)
+`languages/`
 
-**Frontend**
+![JavaScript](https://img.shields.io/badge/JavaScript-0B1220?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-0B1220?style=flat-square&logo=typescript&logoColor=5AA0E8)
+![Python](https://img.shields.io/badge/Python-0B1220?style=flat-square&logo=python&logoColor=FFD43B)
+![Java](https://img.shields.io/badge/Java-0B1220?style=flat-square&logo=openjdk&logoColor=ED8B00)
+![HTML](https://img.shields.io/badge/HTML-0B1220?style=flat-square&logo=html5&logoColor=E34F26)
+![CSS](https://img.shields.io/badge/CSS-0B1220?style=flat-square&logo=css3&logoColor=3B9BE8)
 
-![React](https://img.shields.io/badge/React-0F172A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-0F172A?style=for-the-badge&logo=bootstrap&logoColor=A67EDB)
-![Vite](https://img.shields.io/badge/Vite-0F172A?style=for-the-badge&logo=vite&logoColor=646CFF)
+`frontend/`
 
-**Backend and data**
+![React](https://img.shields.io/badge/React-0B1220?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0B1220?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-0B1220?style=flat-square&logo=bootstrap&logoColor=A67EDB)
+![Vite](https://img.shields.io/badge/Vite-0B1220?style=flat-square&logo=vite&logoColor=646CFF)
 
-![Node.js](https://img.shields.io/badge/Node.js-0F172A?style=for-the-badge&logo=nodedotjs&logoColor=7FCB6A)
-![Express](https://img.shields.io/badge/Express-0F172A?style=for-the-badge&logo=express&logoColor=E2E8F0)
-![MongoDB](https://img.shields.io/badge/MongoDB-0F172A?style=for-the-badge&logo=mongodb&logoColor=47A248)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0F172A?style=for-the-badge&logo=postgresql&logoColor=6B9BE8)
-![MySQL](https://img.shields.io/badge/MySQL-0F172A?style=for-the-badge&logo=mysql&logoColor=5BB4D6)
-![Supabase](https://img.shields.io/badge/Supabase-0F172A?style=for-the-badge&logo=supabase&logoColor=3ECF8E)
-![Firebase](https://img.shields.io/badge/Firebase-0F172A?style=for-the-badge&logo=firebase&logoColor=FFCA28)
+`backend-and-data/`
 
-**AI, agents and machine learning**
+![Node.js](https://img.shields.io/badge/Node.js-0B1220?style=flat-square&logo=nodedotjs&logoColor=7FCB6A)
+![Express](https://img.shields.io/badge/Express-0B1220?style=flat-square&logo=express&logoColor=E2E8F0)
+![MongoDB](https://img.shields.io/badge/MongoDB-0B1220?style=flat-square&logo=mongodb&logoColor=47A248)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0B1220?style=flat-square&logo=postgresql&logoColor=6B9BE8)
+![MySQL](https://img.shields.io/badge/MySQL-0B1220?style=flat-square&logo=mysql&logoColor=5BB4D6)
+![Supabase](https://img.shields.io/badge/Supabase-0B1220?style=flat-square&logo=supabase&logoColor=3ECF8E)
+![Firebase](https://img.shields.io/badge/Firebase-0B1220?style=flat-square&logo=firebase&logoColor=FFCA28)
 
-![Gemini API](https://img.shields.io/badge/Gemini_API-0F172A?style=for-the-badge&logo=googlegemini&logoColor=AE9BD6)
-![LangGraph](https://img.shields.io/badge/LangGraph-0F172A?style=for-the-badge&logo=langchain&logoColor=3CCFA9)
-![Ollama](https://img.shields.io/badge/Ollama-0F172A?style=for-the-badge&logo=ollama&logoColor=E2E8F0)
-![PyTorch](https://img.shields.io/badge/PyTorch-0F172A?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-0F172A?style=for-the-badge&logo=huggingface&logoColor=FFD21E)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-0F172A?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
-![Pandas](https://img.shields.io/badge/Pandas-0F172A?style=for-the-badge&logo=pandas&logoColor=F25CAE)
-![NumPy](https://img.shields.io/badge/NumPy-0F172A?style=for-the-badge&logo=numpy&logoColor=4DABCF)
-![Streamlit](https://img.shields.io/badge/Streamlit-0F172A?style=for-the-badge&logo=streamlit&logoColor=FF4B4B)
-![Pydantic](https://img.shields.io/badge/Pydantic-0F172A?style=for-the-badge&logo=pydantic&logoColor=F5557F)
+`ai-and-ml/`
 
-**Tools and deployment**
+![Gemini API](https://img.shields.io/badge/Gemini_API-0B1220?style=flat-square&logo=googlegemini&logoColor=AE9BD6)
+![LangGraph](https://img.shields.io/badge/LangGraph-0B1220?style=flat-square&logo=langchain&logoColor=3CCFA9)
+![Ollama](https://img.shields.io/badge/Ollama-0B1220?style=flat-square&logo=ollama&logoColor=E2E8F0)
+![PyTorch](https://img.shields.io/badge/PyTorch-0B1220?style=flat-square&logo=pytorch&logoColor=EE4C2C)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-0B1220?style=flat-square&logo=huggingface&logoColor=FFD21E)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-0B1220?style=flat-square&logo=scikitlearn&logoColor=F7931E)
+![Pandas](https://img.shields.io/badge/Pandas-0B1220?style=flat-square&logo=pandas&logoColor=F25CAE)
+![NumPy](https://img.shields.io/badge/NumPy-0B1220?style=flat-square&logo=numpy&logoColor=4DABCF)
+![Streamlit](https://img.shields.io/badge/Streamlit-0B1220?style=flat-square&logo=streamlit&logoColor=FF4B4B)
+![Pydantic](https://img.shields.io/badge/Pydantic-0B1220?style=flat-square&logo=pydantic&logoColor=F5557F)
 
-![Git](https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=E2E8F0)
-![Pytest](https://img.shields.io/badge/Pytest-0F172A?style=for-the-badge&logo=pytest&logoColor=0A9EDC)
-![Netlify](https://img.shields.io/badge/Netlify-0F172A?style=for-the-badge&logo=netlify&logoColor=00C7B7)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-0F172A?style=for-the-badge&logo=googlecloud&logoColor=4285F4)
+`tools-and-deploy/`
+
+![Git](https://img.shields.io/badge/Git-0B1220?style=flat-square&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-0B1220?style=flat-square&logo=github&logoColor=E2E8F0)
+![Pytest](https://img.shields.io/badge/Pytest-0B1220?style=flat-square&logo=pytest&logoColor=0A9EDC)
+![Netlify](https://img.shields.io/badge/Netlify-0B1220?style=flat-square&logo=netlify&logoColor=00C7B7)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-0B1220?style=flat-square&logo=googlecloud&logoColor=4285F4)
 
 ---
 
 ## Recognition
 
-| Year | Recognition |
-|---|---|
-| 2026 | 2nd Runner-Up, RCE Hackathon 2026 |
-| 2026 | Stage 2, ET Times Hackathon |
-| 2025 | Winner, Techy Freezy, Voyage'25 |
-| 2025 to 26 | Luminary Award, department |
-| Ongoing | Gemini Student Ambassador |
+```console
+$ git log --oneline recognition/
+2026        2nd Runner-Up          RCE Hackathon 2026
+2026        Stage 2                ET Times Hackathon
+2025        Winner                 Techy Freezy, Voyage'25
+2025-26     Luminary Award         Department
+ongoing     Gemini Student Ambassador
+```
 
-## Experience and community
+---
+
+## Experience
+
+```console
+$ cat experience.log
+```
 
 | Role | Organisation | Notes |
 |---|---|---|
@@ -231,11 +254,12 @@ flowchart LR
 | Management Team | ACM-W SIST | |
 | Student Coordinator | Sathyabama Startup Cell | Built the website for SHELIX 2026, a national women's innovation hackathon |
 
-## Currently
-
+```console
+$ cat currently.txt
 - Java OOP fundamentals and backend mini projects with SQL
 - DSA topic by topic on LeetCode, from arrays to linked lists to trees
 - Building with AI agents and local LLMs
+```
 
 ---
 
@@ -255,12 +279,16 @@ flowchart LR
 
 ## Contact
 
-<a href="https://www.linkedin.com/in/nunna-saichandana-8ab188326/"><img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=3B9BE8" /></a>
-<a href="https://github.com/nsaichandana"><img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=E2E8F0" /></a>
-<a href="mailto:nsaichandana2006@gmail.com"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=EA4335" /></a>
+```console
+$ contact --all
+```
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0B1220?style=flat-square&logo=linkedin&logoColor=3B9BE8)](https://www.linkedin.com/in/nunna-saichandana-8ab188326/)
+[![GitHub](https://img.shields.io/badge/GitHub-0B1220?style=flat-square&logo=github&logoColor=E2E8F0)](https://github.com/nsaichandana)
+[![Email](https://img.shields.io/badge/Email-0B1220?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:nsaichandana2006@gmail.com)
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=slice&color=0:334155,100:0F172A&height=90&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0B1220&height=60&section=footer&text=exit%200&fontSize=16&fontColor=60A5FA&fontAlignY=65" width="100%" alt="" />
 
 </div>
