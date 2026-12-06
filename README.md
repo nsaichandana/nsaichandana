@@ -3,7 +3,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Saichandana%20N.&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Builder%20%C2%B7%20Hackathon%20Finalist%20%C2%B7%20CSE%20%2728&descSize=18&descAlignY=58" width="100%" alt="header" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=640&lines=I+build+things%2C+break+them%2C+and+learn+why;React+%C2%B7+TypeScript+%C2%B7+Firebase+%C2%B7+Spring+Boot;Road-safety+PWA+%E2%86%92+IIT+Madras+Finalist+%F0%9F%8F%81;Gemini+Student+Ambassador+%E2%9C%A8" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=640&lines=I+build+things%2C+break+them%2C+and+learn+why;React+%C2%B7+TypeScript+%C2%B7+Firebase+%C2%B7+Spring+Boot;Road-safety+PWA+%E2%86%92+IIT+Madras+%F0%9F%8F%81;Gemini+Student+Ambassador+%E2%9C%A8" alt="Typing SVG" /></a>
 
 <br/>
 
