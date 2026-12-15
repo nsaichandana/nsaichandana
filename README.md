@@ -199,7 +199,6 @@ $ ls stack/
 ![Node.js](https://img.shields.io/badge/Node.js-0B1220?style=flat-square&logo=nodedotjs&logoColor=7FCB6A)
 ![Express](https://img.shields.io/badge/Express-0B1220?style=flat-square&logo=express&logoColor=E2E8F0)
 ![MongoDB](https://img.shields.io/badge/MongoDB-0B1220?style=flat-square&logo=mongodb&logoColor=47A248)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0B1220?style=flat-square&logo=postgresql&logoColor=6B9BE8)
 ![MySQL](https://img.shields.io/badge/MySQL-0B1220?style=flat-square&logo=mysql&logoColor=5BB4D6)
 ![Supabase](https://img.shields.io/badge/Supabase-0B1220?style=flat-square&logo=supabase&logoColor=3ECF8E)
 ![Firebase](https://img.shields.io/badge/Firebase-0B1220?style=flat-square&logo=firebase&logoColor=FFCA28)
@@ -235,7 +234,7 @@ $ git log --oneline recognition/
 2026        Stage 2                ET Times Hackathon
 2025        Winner                 Techy Freezy, Voyage'25
 2025-26     Luminary Award         Department
-ongoing     Gemini Student Ambassador
+2025-26     Gemini Student Ambassador
 ```
 
 ---
