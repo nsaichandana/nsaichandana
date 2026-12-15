@@ -1,0 +1,101 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#071426"/>
+      <stop offset="55%" stop-color="#101C3B"/>
+      <stop offset="100%" stop-color="#211B46"/>
+    </linearGradient>
+    <radialGradient id="planet">
+      <stop offset="0%" stop-color="#9AF4FF"/>
+      <stop offset="35%" stop-color="#35C8E8"/>
+      <stop offset="75%" stop-color="#2462B8"/>
+      <stop offset="100%" stop-color="#17265E"/>
+    </radialGradient>
+    <linearGradient id="ring">
+      <stop offset="0%" stop-color="#67F0F3" stop-opacity=".2"/>
+      <stop offset="50%" stop-color="#58DDF7"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="430" rx="24" fill="url(#bg)"/>
+
+  <!-- Stars -->
+  <g fill="#D8F5FF">
+    <circle cx="90" cy="72" r="2"/>
+    <circle cx="240" cy="310" r="1.6"/>
+    <circle cx="410" cy="58" r="1.5"/>
+    <circle cx="560" cy="355" r="2"/>
+    <circle cx="740" cy="62" r="1.5"/>
+    <circle cx="1080" cy="90" r="2"/>
+    <circle cx="1120" cy="320" r="1.5"/>
+    <circle cx="880" cy="365" r="1.7"/>
+    <circle cx="1010" cy="220" r="1.3"/>
+  </g>
+
+  <!-- Orbital rings -->
+  <g fill="none">
+    <ellipse cx="870" cy="215" rx="260" ry="94"
+      stroke="url(#ring)" stroke-width="2.5"
+      transform="rotate(-18 870 215)"/>
+    <ellipse cx="870" cy="215" rx="220" ry="145"
+      stroke="#8B7CFF" stroke-opacity=".55"
+      stroke-width="1.5" transform="rotate(31 870 215)"/>
+    <ellipse cx="870" cy="215" rx="300" ry="64"
+      stroke="#4DE3E8" stroke-opacity=".35"
+      stroke-width="1.2" transform="rotate(12 870 215)"/>
+  </g>
+
+  <!-- Central planet -->
+  <circle cx="870" cy="215" r="82"
+    fill="#36CBEA" opacity=".15" filter="url(#glow)"/>
+  <circle cx="870" cy="215" r="68" fill="url(#planet)"/>
+
+  <path d="M818 193c28-24 74-32 108-10M813 232c40 25 92 20 119-3"
+    fill="none" stroke="#B7F7FF"
+    stroke-opacity=".28" stroke-width="8"
+    stroke-linecap="round"/>
+
+  <circle cx="1068" cy="128" r="8"
+    fill="#A78BFA" filter="url(#glow)"/>
+  <circle cx="666" cy="278" r="6"
+    fill="#5DE6EE" filter="url(#glow)"/>
+
+  <!-- Identity -->
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="78" y="106" fill="#69E7F1"
+      font-size="16" font-weight="700" letter-spacing="5">
+      PERSONAL ENGINEERING UNIVERSE
+    </text>
+
+    <text x="74" y="190" fill="#F4F8FF"
+      font-size="66" font-weight="800" letter-spacing="-2">
+      CHANDANA
+    </text>
+
+    <text x="80" y="234" fill="#C7D8F1"
+      font-size="21" font-weight="600" letter-spacing="2">
+      BUILDING BEYOND THE ORDINARY.
+    </text>
+
+    <path d="M80 270H430" stroke="#5DE6EE" stroke-width="3"/>
+
+    <text x="80" y="311" fill="#A8BDD9"
+      font-size="15" letter-spacing="2">
+      AI SYSTEMS / SOFTWARE ENGINEERING / APPLIED NLP
+    </text>
+
+    <text x="80" y="366" fill="#718AAE"
+      font-size="12" letter-spacing="2">
+      EXPLORE THE WORK. FOLLOW THE ORBITS.
+    </text>
+  </g>
+</svg>
