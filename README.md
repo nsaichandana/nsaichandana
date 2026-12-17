@@ -288,6 +288,4 @@ $ contact --all
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0B1220&height=60&section=footer&text=exit%200&fontSize=16&fontColor=60A5FA&fontAlignY=65" width="100%" alt="" />
-
 </div>
